@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" role="img" aria-label="CHIVORA architectural emblem">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff4b9"/>
+      <stop offset=".18" stop-color="#d3ad63"/>
+      <stop offset=".42" stop-color="#fff1a9"/>
+      <stop offset=".68" stop-color="#ad7d3d"/>
+      <stop offset="1" stop-color="#f1d58a"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1=".5" x2="1" y2=".5">
+      <stop offset="0" stop-color="#80602f"/>
+      <stop offset=".5" stop-color="#ffeaa0"/>
+      <stop offset="1" stop-color="#80602f"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#gold)" stroke="#7a5a31" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M28 228 C72 191 112 180 160 226 C208 180 248 191 292 228 C244 216 203 216 160 252 C117 216 76 216 28 228Z"/>
+    <path d="M160 20 L205 62 L205 190 L160 218Z" fill="url(#edge)"/>
+    <path d="M160 20 L115 62 L115 190 L160 218Z"/>
+    <path d="M160 20 L160 218"/>
+    <path d="M115 62 L125 70 L125 180 L115 190Z"/>
+    <path d="M205 62 L195 70 L195 180 L205 190Z"/>
+    <path d="M115 62 L115 190 L105 184 L105 70Z" fill="#c69a50"/>
+    <path d="M205 62 L205 190 L215 184 L215 70Z" fill="#c69a50"/>
+  </g>
+  <g fill="url(#gold)" stroke="#7a5a31" stroke-width="1.3" stroke-linejoin="round">
+    <path d="M74 142 L95 122 L95 184 L74 196Z"/>
+    <path d="M95 122 L105 130 L105 184 L95 184Z"/>
+    <path d="M246 142 L225 122 L225 184 L246 196Z"/>
+    <path d="M225 122 L215 130 L215 184 L225 184Z"/>
+    <path d="M39 177 L55 162 L55 204 L39 211Z"/>
+    <path d="M281 177 L265 162 L265 204 L281 211Z"/>
+  </g>
+  <path d="M29 228 C75 201 115 201 160 226 C205 201 245 201 291 228" fill="none" stroke="#fff1ad" stroke-width="4"/>
+  <path d="M160 20 L160 218" fill="none" stroke="#fff1ad" stroke-width="3"/>
+</svg>
